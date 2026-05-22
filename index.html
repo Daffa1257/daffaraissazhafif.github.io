@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daffa Raissa Zhafif — Tech & Network Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <div class="nav-container">
+    <a class="nav-logo" href="#home" onclick="showPage('home')">DRZ<span class="dot">.</span></a>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#" onclick="showPage('home')" data-page="home">Home</a></li>
+      <li><a href="#" onclick="showPage('about')" data-page="about">About</a></li>
+      <li><a href="#" onclick="showPage('portfolio')" data-page="portfolio">Portfolio</a></li>
+      <li><a href="#" onclick="showPage('skills')" data-page="skills">Skills</a></li>
+      <li><a href="#" onclick="showPage('contact')" data-page="contact" class="nav-cta">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ==================== PAGE: HOME ==================== -->
+<div class="page active" id="page-home">
+  <section class="hero">
+    <div class="hero-bg">
+      <div class="grid-overlay"></div>
+      <div class="orb orb1"></div>
+      <div class="orb orb2"></div>
+      <div class="orb orb3"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge animate-in delay-1">
+        <span class="badge-dot"></span> Available for Work
+      </div>
+
+      <!-- HERO AVATAR WITH REAL PHOTO -->
+      <div class="hero-avatar animate-in delay-2">
+        <div class="avatar-ring">
+          <div class="avatar-img">
+            <img src="image/dafa.jpeg" alt="Daffa Raissa Zhafif"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+            <svg class="avatar-fallback" width="80" height="80" viewBox="0 0 80 80" fill="none">
+              <circle cx="40" cy="30" r="18" fill="rgba(96,165,250,.25)" stroke="rgba(96,165,250,.6)" stroke-width="1.5"/>
+              <ellipse cx="40" cy="72" rx="28" ry="16" fill="rgba(96,165,250,.15)" stroke="rgba(96,165,250,.4)" stroke-width="1.5"/>
+              <circle cx="40" cy="29" r="11" fill="rgba(147,197,253,.4)"/>
+            </svg>
+          </div>
+        </div>
+        <div class="avatar-status">
+          <span class="ping"></span>
+        </div>
+        <!-- NAME LABEL BELOW AVATAR -->
+        <div class="avatar-name-label">Daffa Raissa Zhafif</div>
+      </div>
+
+      <h1 class="hero-name animate-in delay-3">
+        Daffa Raissa<br><span class="accent">Zhafif</span>
+      </h1>
+      <p class="hero-title animate-in delay-4">
+        <span class="typed-text" id="typedText"></span><span class="cursor-blink">|</span>
+      </p>
+      <p class="hero-desc animate-in delay-5">
+        Siswa SMKN 13 BANDUNG JURUSAN TJKT
+      </p>
+      <div class="hero-btns animate-in delay-6">
+        <button class="btn-primary" onclick="showPage('portfolio')">
+          <span>Lihat Portfolio</span>
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <button class="btn-ghost" onclick="showPage('contact')">Hubungi Saya</button>
+      </div>
+      <div class="hero-nav-pills animate-in delay-7">
+        <button class="pill" onclick="showPage('about')">About Me</button>
+        <button class="pill" onclick="showPage('skills')">Skills</button>
+        <button class="pill" onclick="showPage('portfolio')">Portfolio</button>
+        <button class="pill" onclick="showPage('contact')">Contact</button>
+      </div>
+    </div>
+    <div class="hero-stats animate-in delay-7">
+      <div class="stat-card">
+        <span class="stat-num">2024-2027</span>
+        <span class="stat-label">TAHUN BELAJAR</span>
+      </div>
+    </div>
+  </section>
+  <footer class="footer">
+    <p>© 2026 Daffa Raissa Zhafif · Designed with ♥ &amp; Code</p>
+  </footer>
+</div>
+
+<!-- ==================== PAGE: ABOUT ==================== -->
+<div class="page" id="page-about">
+  <section class="page-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Who I Am</span>
+        <h2 class="section-title">About <span class="accent">Me</span></h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-left">
+          <div class="about-photo-wrap">
+            <div class="about-photo">
+              <!-- ABOUT PHOTO WITH REAL IMAGE -->
+              <img src="image/dafa.jpeg" alt="Daffa Raissa Zhafif"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <svg class="about-photo-fallback" width="120" height="120" viewBox="0 0 120 120" fill="none">
+                <circle cx="60" cy="45" r="28" fill="rgba(96,165,250,.2)" stroke="rgba(96,165,250,.5)" stroke-width="2"/>
+                <ellipse cx="60" cy="108" rx="42" ry="24" fill="rgba(96,165,250,.12)" stroke="rgba(96,165,250,.3)" stroke-width="2"/>
+                <circle cx="60" cy="44" r="17" fill="rgba(147,197,253,.35)"/>
+              </svg>
+            </div>
+            <div class="about-photo-label">Daffa Raissa Zhafif</div>
+            <div class="about-photo-sub">Network Engineer</div>
+          </div>
+
+          <div class="info-card">
+            <h3 class="card-title">🎯 Tujuan Karier</h3>
+            <p>Menjadi seorang Network Engineer yang profesional serta mampu membangun dan mengelola jaringan yang stabil, aman, dan efisien sambil terus mengembangkan kemampuan di bidang teknologi dan jaringan komputer.</p>
+          </div>
+        </div>
+
+        <div class="about-right">
+          <div class="info-card">
+            <h3 class="card-title">📋 Biodata</h3>
+            <table class="bio-table">
+              <tr><td>Nama</td><td>Daffa Raissa Zhafif</td></tr>
+              <tr><td>Lahir</td><td>Bandung, 06 February 2009</td></tr>
+              <tr><td>Tempat</td><td>Bandung, Jawa Barat</td></tr>
+              <tr><td>Email</td><td>morvendivision@gmail.com</td></tr>
+              <tr><td>Status</td><td><span class="badge-open">Open to Work</span></td></tr>
+            </table>
+          </div>
+
+          <div class="info-card">
+            <h3 class="card-title">🎓 Pendidikan</h3>
+            <div class="edu-timeline">
+              <div class="edu-item">
+                <div class="edu-dot"></div>
+                <div class="edu-content">
+                  <span class="edu-year">2024 – Sekarang</span>
+                  <strong>SMK Negeri 13 Bandung</strong>
+                  <p>Teknik Komputer dan Jaringan</p>
+                </div>
+              </div>
+              <div class="edu-item">
+                <div class="edu-dot"></div>
+                <div class="edu-content">
+                  <span class="edu-year">2022 – 2024</span>
+                  <strong>SMP Negeri 2 Cilengkrang</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="info-card">
+            <h3 class="card-title">🎮 Hobi &amp; Minat</h3>
+            <div class="hobi-chips">
+              <span class="hobi-chip">💻 Konfigurasi</span>
+              <span class="hobi-chip">🌐 Networking</span>
+              <span class="hobi-chip">🎨 SMKN 13 BANDUNG</span>
+              <span class="hobi-chip">📚 TEKNIK JARINGAN KOMPUTER</span>
+              <span class="hobi-chip">🔧 Troubleshooting</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <footer class="footer">
+    <p>© 2026 Daffa Raissa Zhafif ·</p>
+  </footer>
+</div>
+
+<!-- ==================== PAGE: PORTFOLIO ==================== -->
+<div class="page" id="page-portfolio">
+  <section class="page-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">My Work</span>
+        <h2 class="section-title">Port<span class="accent">folio</span></h2>
+      </div>
+
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">Semua</button>
+        <button class="filter-btn" data-filter="network">Jaringan</button>
+        <button class="filter-btn" data-filter="web">Web</button>
+        <button class="filter-btn" data-filter="design">Design</button>
+      </div>
+
+      <div class="portfolio-grid" id="portfolioGrid">
+        <div class="project-card" data-cat="network">
+          <div class="project-body">
+            <span class="project-tag">Jaringan</span>
+            <h3>Membangun FTTH Jaringan</h3>
+            <p>Perancangan dan pemasangan infrastruktur FTTH untuk koneksi internet cepat, termasuk terminasi serat optik dan pengujian performa.</p>
+            <button class="btn-detail" onclick="openModal('ftth')">Lihat Detail →</button>
+          </div>
+        </div>
+
+        <div class="project-card" data-cat="network">
+          <div class="project-body">
+            <span class="project-tag">Jaringan</span>
+            <h3>VoIP</h3>
+            <p>Implementasi layanan komunikasi suara over IP dengan konfigurasi SIP, dial plan, dan integrasi perangkat telepon.</p>
+            <button class="btn-detail" onclick="openModal('voip')">Lihat Detail →</button>
+          </div>
+        </div>
+
+        <div class="project-card" data-cat="web">
+          <div class="project-body">
+            <span class="project-tag">Server</span>
+            <h3>Web Server</h3>
+            <p>Setup web server untuk hosting aplikasi dan situs, termasuk konfigurasi virtual host, keamanan, dan optimasi performa.</p>
+            <button class="btn-detail" onclick="openModal('webserver')">Lihat Detail →</button>
+          </div>
+        </div>
+
+        <div class="project-card" data-cat="web">
+          <div class="project-body">
+            <span class="project-tag">Server</span>
+            <h3>XAMPP</h3>
+            <p>Instalasi dan konfigurasi XAMPP untuk environment pengembangan lokal PHP/MySQL dengan manajemen database yang mudah.</p>
+            <button class="btn-detail" onclick="openModal('xampp')">Lihat Detail →</button>
+          </div>
+        </div>
+
+        <div class="project-card" data-cat="network">
+          <div class="project-body">
+            <span class="project-tag">Jaringan</span>
+            <h3>Cisco NAT Static</h3>
+            <p>Konfigurasi NAT statis pada router Cisco untuk memetakan alamat IP publik ke server internal dengan akses terbuka.</p>
+            <button class="btn-detail" onclick="openModal('natstatic')">Lihat Detail →</button>
+          </div>
+        </div>
+
+        <div class="project-card" data-cat="network">
+          <div class="project-body">
+            <span class="project-tag">Jaringan</span>
+            <h3>NAT Dynamic</h3>
+            <p>Penerapan NAT dinamis (PAT) untuk memungkinkan akses internet jaringan internal dengan satu alamat IP publik.</p>
+            <button class="btn-detail" onclick="openModal('natdynamic')">Lihat Detail →</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Modal -->
+  <div class="modal-overlay" id="modalOverlay" onclick="closeModal()">
+    <div class="modal-box" onclick="event.stopPropagation()">
+      <button class="modal-close" onclick="closeModal()">✕</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <p>© 2026 Daffa Raissa Zhafif ·</p>
+  </footer>
+</div>
+
+<!-- ==================== PAGE: SKILLS ==================== -->
+<div class="page" id="page-skills">
+  <section class="page-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">What I Know</span>
+        <h2 class="section-title">My <span class="accent">Skills</span></h2>
+      </div>
+      <div class="skills-col">
+        <h3 class="skills-cat">🔧 Networking</h3>
+        <div class="skill-list">
+          <div class="skill-item">
+            <div class="skill-info"><span>Networking</span><span class="skill-pct">77%</span></div>
+            <div class="skill-bar"><div class="skill-fill accent-bar" style="--w:77%"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info"><span>Cisco (Packet Tracer)</span><span class="skill-pct">79%</span></div>
+            <div class="skill-bar"><div class="skill-fill accent-bar" style="--w:79%"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info"><span>Troubleshooting MikroTik</span><span class="skill-pct">82%</span></div>
+            <div class="skill-bar"><div class="skill-fill accent-bar" style="--w:82%"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info"><span>Microsoft Office</span><span class="skill-pct">84%</span></div>
+            <div class="skill-bar"><div class="skill-fill accent-bar" style="--w:84%"></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="cert-section">
+        <h3 class="skills-cat">Soft Skills</h3>
+        <div class="cert-grid">
+          <div class="cert-card">
+            <div class="cert-icon">👥</div>
+            <strong>Teamwork</strong>
+            <span></span>
+          </div>
+          <div class="cert-card">
+            <div class="cert-icon">🗣️</div>
+            <strong>Berkomunikasi Cukup Baik</strong>
+            <span></span>
+          </div>
+          <div class="cert-card">
+            <div class="cert-icon">⚡</div>
+            <strong>Problem Solving</strong>
+            <span></span>
+          </div>
+          <div class="cert-card">
+            <div class="cert-icon">🎯</div>
+            <strong>Fokus &amp; Disiplin</strong>
+            <span></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <footer class="footer">
+    <p>© 2026 Daffa Raissa Zhafif ·</p>
+  </footer>
+</div>
+
+<!-- ==================== PAGE: CONTACT ==================== -->
+<div class="page" id="page-contact">
+  <section class="page-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Get in Touch</span>
+        <h2 class="section-title">Con<span class="accent">tact</span></h2>
+      </div>
+
+      <div class="contact-layout">
+        <div class="contact-left">
+          <div class="info-card contact-info-card">
+            <h3 class="card-title">Mari Terhubung 👋</h3>
+            <p style="color:var(--muted);line-height:1.7;margin-bottom:1.5rem">
+              Tertarik untuk berkolaborasi, diskusi teknologi, atau ada pertanyaan?
+              Jangan ragu untuk menghubungi saya!
+            </p>
+            <div class="contact-items">
+              <a href="mailto:morvendivision@gmail.com" class="contact-item">
+                <div class="contact-item-icon email-icon">✉️</div>
+                <div>
+                  <strong>Email</strong>
+                  <span>morvendivision@gmail.com</span>
+                </div>
+              </a>
+              <a href="https://wa.me/6281222760446" target="_blank" class="contact-item">
+                <div class="contact-item-icon wa-icon">💬</div>
+                <div>
+                  <strong>WhatsApp</strong>
+                  <span>+62 812-2276-0446</span>
+                </div>
+              </a>
+              <a href="https://instagram.com/dfrsaaz" target="_blank" class="contact-item">
+                <div class="contact-item-icon ig-icon">📸</div>
+                <div>
+                  <strong>Instagram</strong>
+                  <span>@dfrsaaz</span>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <div class="social-row">
+            <a href="#" class="social-btn" aria-label="GitHub">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+            </a>
+            <a href="http://daffaraissazhafifxtjkt3.blogspot.com/" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Blogger">
+              <svg width="20" height="20" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect width="24" height="24" rx="2" fill="#ff5722"/>
+                <path d="M16.5 7.5c-1.26 0-2.28.46-3.06 1.38-.78.92-1.17 2.25-1.17 3.99s.39 3.07 1.17 3.99c.78.92 1.8 1.38 3.06 1.38 1.14 0 2.03-.26 2.67-.78.64-.52.96-1.28.96-2.28V9.06c0-1-.32-1.76-.96-2.28-.64-.52-1.53-.78-2.67-.78z" fill="#fff"/>
+              </svg>
+            </a>
+            <a href="https://instagram.com/dfrsaaz" target="_blank" class="social-btn" aria-label="Instagram">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-right">
+          <div class="info-card contact-form-card">
+            <h3 class="card-title">Kirim Pesan 📩</h3>
+            <form class="contact-form" onsubmit="submitForm(event)">
+              <div class="form-group">
+                <label>Nama Lengkap</label>
+                <input type="text" placeholder="Masukkan nama kamu" required />
+              </div>
+              <div class="form-group">
+                <label>Email</label>
+                <input type="email" placeholder="email@example.com" required />
+              </div>
+              <div class="form-group">
+                <label>Subjek</label>
+                <input type="text" placeholder="Topik pesan" />
+              </div>
+              <div class="form-group">
+                <label>Pesan</label>
+                <textarea rows="5" placeholder="Tulis pesanmu di sini..." required></textarea>
+              </div>
+              <button type="submit" class="btn-primary full-width">
+                <span>Kirim Pesan</span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M14 2L2 7l5 2 2 5 5-12z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+            </form>
+            <div class="form-success" id="formSuccess">
+              ✅ Pesan berhasil dikirim! Terima kasih.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <footer class="footer">
+    <p>© 2026 Daffa Raissa Zhafif ·</p>
+  </footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
